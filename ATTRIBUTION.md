@@ -1,60 +1,33 @@
 # Attribution
 
-This repository is a preservation fork of the **ZX Spectrum USB Keyboard**
-project by **Bob / getis**.
+This repository is an unmodified preservation fork of the original
+`spectrum-usb-keyboard` project.
 
 ## Original Project
 
-**Original author:** Bob / getis  
-**Repository:** https://github.com/getis/spectrum-usb-keyboard  
-**Project article:** https://bytesnbits.co.uk/usb-zx-spectrum-keyboard/
+**Project:** spectrum-usb-keyboard  
+**Upstream repository:** https://github.com/getis/spectrum-usb-keyboard
 
-All credit for the original project, source code and circuit material remains
-with the original author and respective copyright holders.
+The original source code, circuit diagrams, documentation, and other
+upstream material are attributed to their respective original author(s)
+and contributors.
 
-## About This Fork
+## Purpose of This Fork
 
-This fork is maintained by **Neil Feltham** for retro-computing preservation
-and to explore its use alongside the **Membrane81** emulator.
+This repository is maintained for preservation and technical reference,
+and to complement my existing and future Sinclair ZX Spectrum emulation
+and retro-computing projects.
 
-Membrane81 is a separate project and was not part of the original ZX Spectrum
-USB Keyboard project.
+The upstream material has not been modified as part of this preservation
+fork.
 
-## Upstream Files
+## Authorship and Licensing
 
-The following files originated with the upstream project:
+I make no claim of authorship over the upstream material.
 
-- `ArduinoKeyboard.ino`
-- `Circuit Diagram.jpg`
+I also make no claim regarding its licensing and do not attempt to alter,
+supplement, or relicense the original project's material.
 
-Unless noted below, these files should be regarded as preserved upstream
-material rather than original work by the maintainer of this fork.
-
-## Modifications
-
-Record significant changes to upstream files here:
-
-| File | Modification |
-|------|--------------|
-| `ArduinoKeyboard.ino` | None |
-| `Circuit Diagram.jpg` | None |
-
-Update this table if either file is modified.
-
-## Copyright and Licensing
-
-Copyright in the original project material remains with its respective
-copyright holder(s).
-
-No licence for the upstream material should be inferred from this fork or
-this attribution notice.
-
-Unless explicitly stated otherwise, original documentation or other new
-material created specifically for this fork is:
-
-Copyright © Neil Feltham
-
-## Acknowledgements
-
-Special thanks to **Bob / getis** for creating and documenting the original
-ZX Spectrum USB Keyboard project.
+Any copyright, authorship, or licensing applicable to the original
+material remains a matter for the respective rights holders and the
+upstream project.
